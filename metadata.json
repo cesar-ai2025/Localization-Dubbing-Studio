@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Dubbing Studio",
+  "description": "Professional-grade AI dubbing and localization platform using Google Gemini. Translate and dub video content across 29+ languages while preserving original tone and emotion.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
